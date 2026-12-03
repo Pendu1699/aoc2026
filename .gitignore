@@ -1,0 +1,4 @@
+input*.txt
+example*.txt
+.DS_Store
+__pycache__/
